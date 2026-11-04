@@ -19,8 +19,8 @@
     "test": "node --test scripts/__tests__/*.test.js"
   },
   "devDependencies": {
-    "@electron/rebuild": "4.0.4",
-    "better-sqlite3": "12.11.1",
-    "electron": "44.9.3"
+    "@electron/rebuild": "4.2.1",
+    "better-sqlite3": "13.0.3",
+    "electron": "45.2.2"
   }
 }

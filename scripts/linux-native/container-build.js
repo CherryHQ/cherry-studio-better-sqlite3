@@ -64,6 +64,9 @@ function main() {
     throw new Error(`Missing verified Electron headers: ${electronHeadersPath}`)
   }
 
+  // better-sqlite3 skips compilation when a bundled N-API prebuild exists.
+  fs.rmSync(path.join(workDir, 'node_modules', 'better-sqlite3', 'prebuilds'), { recursive: true, force: true })
+
   run(
     path.join(workDir, 'node_modules', '.bin', 'electron-rebuild'),
     [
