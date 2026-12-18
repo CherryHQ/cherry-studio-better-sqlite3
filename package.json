@@ -21,6 +21,6 @@
   "devDependencies": {
     "@electron/rebuild": "4.2.1",
     "better-sqlite3": "13.0.3",
-    "electron": "45.2.2"
+    "electron": "45.8.2"
   }
 }
